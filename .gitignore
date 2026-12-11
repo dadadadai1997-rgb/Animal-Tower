@@ -1,0 +1,25 @@
+# Track the Unity project source, packages and shared settings.
+/*
+!/.gitignore
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+
+# Local machine files and signing material.
+.DS_Store
+Thumbs.db
+desktop.ini
+*.csproj
+*.sln
+*.user
+*.log
+*.apk
+*.aab
+*.keystore
+*.jks
+*.pfx
+*.p12
+*.pem
+*.key
+.env
+.env.*
